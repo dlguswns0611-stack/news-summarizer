@@ -114,7 +114,7 @@ if submitted:
                     
                     with st.expander(f"{idx}. {news['title']}", expanded=True):
                         st.markdown(f"**핵심 문장 요약:**\n> {summary}")
-                        st.markdown(f"[기사 원문 보러가기]({news['link']})")import streamlit as st
+                        st.markdown(f"[기사 원문 보러가기]({news['link']})")
 import requests
 from bs4 import BeautifulSoup
 import datetime
